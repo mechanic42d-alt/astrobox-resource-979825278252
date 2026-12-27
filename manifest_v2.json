@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "晴蓝底色衬托奶油白数字和草莓冰淇淋。草莓轻轻弹起，星光交替闪烁，一道亮光掠过玻璃杯沿。\n\n上排显示小时，下排显示分钟。亮屏时动画自动循环，无需触碰。开启息屏显示后，时间和甜品杯以彩色线条呈现。",
+    "icon" : "media/icon.png",
+    "id" : "979825278252",
+    "name" : "草莓晴空",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
